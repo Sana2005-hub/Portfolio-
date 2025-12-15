@@ -1,0 +1,94 @@
+:root {
+  --bg: #7fee69;
+  --text: #222222;
+  --card: #15aec9;
+}
+
+body.dark {
+  --bg: #410606;
+  --text: #867d7d;
+  --card: #444309;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.header {
+  text-align: center;
+  padding: 2rem;
+}
+
+.profile-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.navbar {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  background: var(--card);
+  padding: 1rem;
+  position: sticky;
+  top: 0;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: var(--text);
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  color: #0077ff;
+}
+
+.card {
+  max-width: 900px;
+  margin: 2rem auto;
+  background: var(--card);
+  padding: 2rem;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.skills-list li {
+  list-style: none;
+  background: #0077ff;
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+}
+
+.project img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+@media (max-width: 600px) {
+  .skills-list {
+    justify-content: center;
+  }
+}
